@@ -1,0 +1,10 @@
+# Optional RAG embedding runtime.
+#
+# Install this only on machines that generate real embeddings:
+#   pip install -r requirements-rag.txt
+#
+# PyTorch is large (hundreds of MB). The default pipeline and test suite use the
+# deterministic hashing provider, so this file is not required for development,
+# Django checks or unit tests.
+-r requirements.txt
+sentence-transformers>=3,<6
